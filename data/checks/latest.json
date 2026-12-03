@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:35:04Z",
+ "generated": "2026-12-03T06:24:57Z",
  "latest": {
   "lexwork-ehrendingen-city|switzerland/aargau/ehrendingen/acts": {
    "attempt": 1,
@@ -23,11 +23,11 @@
     "repo": 38,
     "source_in_scope": 38
    },
-   "check_id": "ch-lexwork-ehrendingen-city-20261202T053051Z",
+   "check_id": "ch-lexwork-ehrendingen-city-20261203T053714Z",
    "commits": null,
    "corpus": "switzerland/aargau/ehrendingen/acts",
    "error": null,
-   "finished": "2026-12-02T05:31:10Z",
+   "finished": "2026-12-03T05:37:34Z",
    "flags": [],
    "gap": 3,
    "note": "ehrendingen.tlex.ch: index of 41 acts (41 in force); held 38; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 3 published only as PDF; 6 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
@@ -47,7 +47,7 @@
    },
    "snapshot": "41 entries, 41 in force (ehrendingen.tlex.ch)",
    "source": "lexwork-ehrendingen-city",
-   "started": "2026-12-02T05:30:51Z",
+   "started": "2026-12-03T05:37:14Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
