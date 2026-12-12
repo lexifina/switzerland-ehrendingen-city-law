@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Ehrendingen: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-11 15:06 UTC, Ehrendingen: Systematische Sammlung (ehrendingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-12 15:06 UTC, Ehrendingen: Systematische Sammlung (ehrendingen.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,15 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-12 15:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t150610z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 14:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t140610z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 13:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t130619z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 12:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t120612z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 11:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t110613z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 10:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t100608z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 09:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t090609z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 08:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t080610z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-12 05:28](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261212t052838z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261211t150610z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-11 14:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261211t140618z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-11 13:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261211t130624z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
