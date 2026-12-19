@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T23:41:22Z",
+ "generated": "2026-12-19T15:09:15Z",
  "latest": {
   "lexwork-ehrendingen-city|switzerland/aargau/ehrendingen/acts": {
-   "attempt": 5,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-ehrendingen-city-20261218T233800Z",
+   "check_id": "ch-lexwork-ehrendingen-city-20261219T150616Z",
    "commits": null,
    "corpus": "switzerland/aargau/ehrendingen/acts",
-   "error": "RuntimeError: git fetch -q --filter=blob:none (switzerland-ehrendingen-city-law): fatal: unable to access 'https://github.com/lexifina/switzerland-ehrendingen-city-law.git/': Could not resolve host: github.com\n",
-   "finished": "2026-12-18T23:38:04Z",
+   "error": "RuntimeError: switzerland-ehrendingen-city-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-19T15:06:17Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-ehrendingen-city",
-   "started": "2026-12-18T23:38:00Z",
+   "started": "2026-12-19T15:06:16Z",
    "unexplained": 0,
    "verify": null
   }
