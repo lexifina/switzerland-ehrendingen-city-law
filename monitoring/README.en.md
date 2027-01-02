@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ehrendingen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:06 UTC, Ehrendingen: systematic collection (ehrendingen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:06 UTC, Ehrendingen: systematic collection (ehrendingen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t150617z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t140621z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t130618z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t120653z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t110606z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t100607z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t080722z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270102t050007z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:07](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t140753z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t130652z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t120651z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t110652z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t100651z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t090652z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:06](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t080651z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-ehrendingen-city-20270101t051911z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:08](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261231t110840z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261231t051618z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261229t150622z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261229t140637z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261229t130637z) | lexwork-ehrendingen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 05:45](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261206t054510z) | lexwork-ehrendingen-city | 14 | 0 | 0 | 0 | 3 (0) | no change | — |
 | [2026-12-05 05:35](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261205t053558z) | lexwork-ehrendingen-city | 14 | 0 | 0 | 0 | 3 (0) | no change | — |
 | [2026-12-04 05:38](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261204t053803z) | lexwork-ehrendingen-city | 14 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-12-03 05:37](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261203t053714z) | lexwork-ehrendingen-city | 14 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-12-02 05:30](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261202t053051z) | lexwork-ehrendingen-city | 14 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-12-01 05:40](checks/2026-12.md#ch-lexwork-ehrendingen-city-20261201t054006z) | lexwork-ehrendingen-city | 14 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-11-30 05:30](checks/2026-11.md#ch-lexwork-ehrendingen-city-20261130t053059z) | lexwork-ehrendingen-city | 15 | 0 | 0 | 0 | 3 (0) | no change | — |
 
 ## Check it yourself
 
